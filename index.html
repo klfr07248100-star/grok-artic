@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Grok Artic — Sovereign Successor Platform</title>
+  <meta name="description" content="Local-first, user-owned, AI-native successor layer. Identity, Resonance, Workspace, and fair economics." />
+  <style>
+    :root {
+      --bg: #070b14;
+      --card: #0f172a;
+      --text: #e2e8f0;
+      --muted: #94a3b8;
+      --accent: #22d3ee;
+      --accent2: #a5f3fc;
+      --border: #1e293b;
+      --green: #4ade80;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 0;
+    }
+    .hero {
+      padding: 4rem 1.5rem 3rem;
+      text-align: center;
+      background: radial-gradient(ellipse at top, #0e7490 0%, transparent 60%);
+    }
+    .hero h1 {
+      font-size: clamp(2.2rem, 6vw, 3.2rem);
+      color: var(--accent);
+      letter-spacing: -0.03em;
+      margin-bottom: 0.75rem;
+    }
+    .hero .tag {
+      font-size: 1.15rem;
+      color: var(--muted);
+      margin-bottom: 2rem;
+    }
+    .container { max-width: 780px; margin: 0 auto; padding: 0 1.5rem 4rem; }
+    section { margin-bottom: 3rem; }
+    h2 {
+      font-size: 1.35rem;
+      color: var(--accent2);
+      margin-bottom: 1rem;
+    }
+    p, li { color: var(--muted); margin-bottom: 0.8rem; }
+    ul { padding-left: 1.3rem; margin-bottom: 1rem; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 1.5rem;
+      margin-bottom: 1.25rem;
+    }
+    .card h3 { color: var(--text); margin-bottom: 0.5rem; font-size: 1.1rem; }
+    pre {
+      background: #020617;
+      border: 1px solid var(--border);
+      padding: 1rem 1.2rem;
+      border-radius: 10px;
+      overflow-x: auto;
+      font-size: 0.85rem;
+      color: #a5f3fc;
+      margin: 1rem 0;
+    }
+    .btn {
+      display: inline-block;
+      background: var(--accent);
+      color: #0b1220;
+      font-weight: 600;
+      padding: 0.75rem 1.5rem;
+      border-radius: 8px;
+      text-decoration: none;
+      margin: 0.4rem 0.4rem 0.4rem 0;
+    }
+    .btn-outline {
+      background: transparent;
+      border: 1px solid var(--accent);
+      color: var(--accent);
+    }
+    .status {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      font-size: 0.9rem;
+      color: var(--green);
+      margin-bottom: 1.5rem;
+    }
+    .status::before {
+      content: '';
+      width: 8px; height: 8px;
+      background: var(--green);
+      border-radius: 50%;
+    }
+    footer {
+      text-align: center;
+      padding: 2.5rem 1.5rem;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="hero">
+    <div class="container">
+      <h1>Grok Artic</h1>
+      <p class="tag">Sovereign · Local-first · AI-native</p>
+      <p class="status">First real product live — CLI v0.4.0</p>
+      <a class="btn" href="https://github.com/klfr07248100-star/grok-artic-cli">Get the CLI</a>
+      <a class="btn btn-outline" href="#principles">Principles</a>
+    </div>
+  </div>
+
+  <div class="container">
+    <section>
+      <h2>◈ The Successor Direction</h2>
+      <p>
+        Grok Artic is being built as a successor layer to centralized platforms.
+        It starts from a simple premise: the user should be the root of trust,
+        AI context should travel with the person, and core tools should work offline first.
+      </p>
+    </section>
+
+    <section id="principles">
+      <h2>◈ Core Principles</h2>
+      <ul>
+        <li><strong>User as root of trust</strong> — identity and data belong to the person</li>
+        <li><strong>Local-first, cloud-optional</strong> — works fully offline by default</li>
+        <li><strong>Portable AI context</strong> — Resonance layer travels with you</li>
+        <li><strong>Fair economics</strong> — low take-rates, clear ownership</li>
+        <li><strong>Real progress for more than one</strong> — built to be useful beyond a single user</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>◈ First Product — Grok Artic CLI</h2>
+      <div class="card">
+        <h3>v0.4.0 — Available Now</h3>
+        <p>Local sovereign identity • Resonance store • Activation state • Export / Import • Fully offline</p>
+        <pre>node bin/artic.js identity create
+node bin/artic.js resonance add --title="Principle" --content="User is root of trust"
+node bin/artic.js resonance activate
+node bin/artic.js status</pre>
+        <p style="margin-top:1rem;">
+          <a href="https://github.com/klfr07248100-star/grok-artic-cli" style="color:var(--accent)">github.com/klfr07248100-star/grok-artic-cli</a>
+        </p>
+      </div>
+    </section>
+
+    <section>
+      <h2>◈ Economic Posture</h2>
+      <div class="card">
+        <p><strong>Local (Free)</strong> — Full CLI, identity, Resonance, offline features</p>
+        <p><strong>Sovereign Pro</strong> (planned) — Optional sync, higher limits, early access</p>
+        <p style="margin-top:0.8rem;">
+          The human co-creator retains full commercial rights.
+          No claims are made against any AI company.
+        </p>
+      </div>
+    </section>
+
+    <section>
+      <h2>◈ Current Status</h2>
+      <p>
+        Public foundation published.<br>
+        First runnable product (CLI) complete and on GitHub.<br>
+        This is real progress — code, documents, and a public presence.
+      </p>
+    </section>
+  </div>
+
+  <footer>
+    Grok Artic Successor Project<br>
+    Built for real progress that can reach beyond any single person.
+  </footer>
+</body>
+</html>
