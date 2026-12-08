@@ -1,0 +1,26 @@
+name: Hosted Runner Allocation Probe
+
+on:
+  push:
+    branches:
+      - diag/gha-hosted-runner-probe-20261208
+
+permissions:
+  contents: read
+
+jobs:
+  runner-probe:
+    name: Public hosted-runner probe
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - name: Report runner allocation
+        shell: bash
+        run: |
+          echo "K.A.T.Y. runner allocation probe"
+          echo "Repository visibility: public"
+          echo "Runner name: ${RUNNER_NAME}"
+          echo "Runner OS: ${RUNNER_OS}"
+          echo "Runner architecture: ${RUNNER_ARCH}"
+          echo "Ref: ${GITHUB_REF}"
+          echo "No checkout, third-party actions, secrets, or private source used."
